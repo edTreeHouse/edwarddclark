@@ -333,3 +333,5 @@
     justify-self: stretch;
   }
 }
+
+.ideas-feature-art img.article-thumbnail { aspect-ratio: auto; object-fit: contain; background: var(--background); }
