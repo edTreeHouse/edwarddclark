@@ -132,3 +132,16 @@
     min-height: 25rem;
   }
 }
+
+/* Single-entry academic service card, independent of the four-pillar grid. */
+.about-cards.about-cards--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.about-cards--single article {
+  min-height: 0;
+}
+
+.about-cards--single h3 {
+  margin-top: 0.8rem;
+}
