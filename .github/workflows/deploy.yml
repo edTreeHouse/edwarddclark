@@ -186,6 +186,11 @@ jobs:
           curl --fail --silent --show-error --location --retry 5 --retry-delay 2 --retry-all-errors \
             "https://${DOMAIN_NAME}/observatory/app.js" --output /tmp/observatory-app.js
 
+          curl --fail --silent --show-error --location --retry 5 --retry-delay 2 --retry-all-errors "https://${DOMAIN_NAME}/about/" --output /tmp/about.html
+          curl --fail --silent --show-error --location --retry 5 --retry-delay 2 --retry-all-errors "https://${DOMAIN_NAME}/about/about.css?v=274d1fc" --output /tmp/about.css
+          cmp website/about/index.html /tmp/about.html
+          cmp website/about/about.css /tmp/about.css
+
           cmp website/index.html /tmp/index.html
           cmp website/favicon.svg /tmp/favicon.svg
           cmp website/favicon-96x96.png /tmp/favicon-96x96.png
