@@ -335,3 +335,11 @@
 }
 
 .ideas-feature-art img.article-thumbnail { aspect-ratio: auto; object-fit: contain; background: var(--background); }
+
+/* Professional profile: readable immediately, with restrained credentials. */
+.edc-orb-intro .hero-copy { animation: none; }
+.career-highlights { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 1.5rem; margin-top:1.75rem; padding-top:1.25rem; border-top:1px solid var(--line); max-width:38rem; }
+.career-highlights strong,.career-highlights span { display:block; overflow-wrap:anywhere; }
+.career-highlights strong { color:var(--text); font-size:1rem; font-weight:650; }
+.career-highlights span { color:var(--muted); font-size:.85rem; line-height:1.5; }
+@media(max-width:24rem){.career-highlights{grid-template-columns:1fr;}}
